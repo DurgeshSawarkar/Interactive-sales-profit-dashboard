@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Sales & Profit Analytics Dashboard
 
 A Python-based data visualization project that explores sales and profit data using Matplotlib and Gradio.
@@ -72,7 +72,7 @@ python gradio_app.py
 
 For detailed information about the business use case, objectives, problem statement, and implementation, refer to:
 
-[Project Documentation & Implementation](docs/project-documentation-and-implementation.md)
+[Project Documentation & Implementation](Docs)
 
 ---
 
