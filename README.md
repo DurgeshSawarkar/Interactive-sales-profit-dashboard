@@ -1,3 +1,5 @@
+# Hello, I am Durgesh
+# Here is the project overview and information.
 
 # Sales & Profit Analytics Dashboard
 
@@ -74,9 +76,4 @@ For detailed information about the business use case, objectives, problem statem
 
 [Project Documentation & Implementation](Docs)
 
----
-
 **Purpose:** Python Data Visualization Practice
-=======
-# Interactive-sales-profit-dashboard
->>>>>>> 69d2c1afc696cb1b33d7ee3b050975a919988935
